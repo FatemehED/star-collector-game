@@ -1,0 +1,22 @@
+STAR COLLECTOR GAME - LIBRARY DOCUMENTATION
+
+Required Libraries:
+------------------
+1. turtle
+   - Purpose: Provides graphics and game window
+   - Usage: 
+     * Creates game screen and player character
+     * Handles visual elements and animations
+     * Manages keyboard input controls
+
+2. random
+   - Purpose: Random number generation
+   - Usage:
+     * Random star placement
+     * Respawn positions after collection
+
+3. time
+   - Purpose: Game timing control
+   - Usage:
+     * Controls game loop speed (0.01s delay)
+     * Prevents excessive CPU usage
